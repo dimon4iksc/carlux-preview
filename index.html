@@ -170,6 +170,42 @@ footer h5{color:#fff;font-size:14px;margin-bottom:16px}footer li{list-style:none
 .bk-f input{width:100%;margin-top:6px;padding:15px 16px;border:1px solid var(--line);border-radius:10px;font:16px Inter;outline:none}.bk-f input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(78,124,250,.15)}
 .bk-fine{font-size:12px;color:var(--mute);margin-top:16px}.bk-fine a{color:var(--blue);font-weight:600}
 .bk-done{text-align:center;padding-top:40px}.bk-ok{width:76px;height:76px;margin:0 auto 18px;border-radius:50%;background:rgba(78,124,250,.12);color:var(--blue);display:grid;place-items:center;font-size:34px}.bk-done .bk-title{color:var(--ink)}.bk-done p{color:var(--mute);margin-bottom:24px}
+
+/* mobile adaptation */
+.bk{overflow:hidden}
+@media(max-width:900px){html,body{overflow-x:clip}.hero .wrap>*,.sh>*,.ab>*,.faq>*,.ct>*,.sl>*,.rw>*,.fg>*{min-width:0}.hero .wrap{gap:40px}.ab .ph img:first-child{height:auto}}
+@media(max-width:600px){
+ .wrap{width:auto;margin:0 16px}
+ .top{font-size:12px}.top .wrap{height:34px;text-align:center}
+ .hdr .wrap{height:64px;gap:12px;justify-content:space-between}.logo img{height:38px}.hdr .btn{padding:11px 14px;font-size:14px}
+ section{padding:64px 0}.hero{padding:28px 0 64px!important}
+ .hero h1{font-size:36px;margin:14px 0 16px}.hero p.lead{font-size:16px}
+ .checks{grid-template-columns:1fr;gap:10px;margin:22px 0 26px}
+ .hero .cta{flex-direction:column}.hero .cta .btn{width:100%;padding:16px}
+ .hv{height:330px}.hv .m{inset:0;border-radius:18px}.hv .s{width:120px;height:150px;left:10px;bottom:-26px;border-width:4px;border-radius:14px}
+ .chip{padding:10px 12px;gap:8px;font-size:12px;border-radius:12px}.chip b{font-size:17px}.chip i{width:32px;height:32px}
+ .chip.c1{top:12px;right:12px}.chip.c2{bottom:-22px;right:12px}
+ .calc{margin-top:-24px}.calc .box{grid-template-columns:1fr;padding:20px;gap:14px;border-radius:16px}.calc .res{padding:0}.calc .res b{font-size:28px}.calc .btn{width:100%}
+ .sh{gap:12px;margin-bottom:28px}.sh h2{font-size:30px}
+ .sl,.rw,.fg{grid-template-columns:1fr}.si .im{height:200px}.fg{gap:28px}
+ .nums{padding:48px 0}.nums .wrap{gap:26px 0}.nums div div{padding:0 14px}.nums b{font-size:34px}.nums span{font-size:13px}
+ .cmp{border-radius:14px}.cmp table{font-size:13px;table-layout:fixed}
+ .cmp th,.cmp td{padding:12px 8px;word-break:break-word}.cmp th:first-child,.cmp td:first-child{padding-left:12px}
+ .cmp th:nth-child(n+2),.cmp td:nth-child(n+2){width:86px}.cmp th{font-size:11.5px}
+ .cmp tr.pr td{font-size:15px}.cmp td .btn{padding:10px 8px;font-size:13px;width:100%}
+ .ab{gap:30px}.ab .ph{gap:10px}.ab .ph img{height:150px}.ab .ph img:first-child{height:310px}
+ .ab li{gap:4px 12px;font-size:15px;flex-wrap:wrap}.ab li span{text-align:right}
+ .faq{gap:16px}summary{font-size:16px;gap:14px}
+ .ct{border-radius:16px}.ct .l{padding:24px 18px}.ct .l h2{font-size:30px}.ct .map{min-height:240px}
+ footer{padding:50px 0 96px}.cp{flex-direction:column;gap:6px}
+ .float{right:14px;bottom:14px}.float a{width:50px;height:50px;font-size:20px}
+ .bk-head{padding:22px 18px 16px}.bk-title{font-size:23px;margin-bottom:14px}.bk-body{padding:20px 18px}.bk-x{right:14px;top:16px}
+ .top .wrap{height:auto;padding:7px 0;line-height:1.35;font-size:11.5px}
+ .ab h2{font-size:32px!important;overflow-wrap:anywhere}
+ .chip.c1{left:12px;right:auto}
+ .nums b{font-size:clamp(24px,7.6vw,30px);white-space:nowrap}.nums div div{padding:0 10px}
+ .ct .l .btn{flex:1 1 100%}
+}
 </style>
 </head>
 <body>
@@ -291,7 +327,7 @@ footer h5{color:#fff;font-size:14px;margin-bottom:16px}footer li{list-style:none
   <div class="wrap ct">
     <div class="l"><span class="kick">Контакти</span><h2>Приїжджайте в зручну студію</h2>
       <div class="addr"><div><b>вул. Богдана Кріля «Пірата», 13</b><small>Львів · Маршрут →</small></div><div><b>вул. Чорновола, 45а</b><small>Львів · Маршрут →</small></div></div>
-      <div style="display:flex;gap:10px"><a href="tel:+380972189000" class="btn btn-navy">+38 097 218 9000</a><a href="#" class="btn btn-blue" data-book>Записатися</a></div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><a href="tel:+380972189000" class="btn btn-navy">+38 097 218 9000</a><a href="#" class="btn btn-blue" data-book>Записатися</a></div>
     </div>
     <div class="map"></div>
   </div>
@@ -308,7 +344,7 @@ footer h5{color:#fff;font-size:14px;margin-bottom:16px}footer li{list-style:none
 </div></footer>
 <div class="float"><a href="#" style="background:#229ED9">✈</a><a href="tel:+380972189000" style="background:var(--blue)">✆</a></div>
 
-<script src="assets/booking.js"></script>
+<script src="assets/booking.js?v=2"></script>
 <script>
 const {PRICES,fmt}=CarLuxBook,cs=document.getElementById('cs'),cc=document.getElementById('cc');
 function u(){const v=PRICES[cs.value];document.getElementById('cr').textContent=fmt(v.p[cc.value],v.unit);document.getElementById('cb').dataset.book=cs.value}
