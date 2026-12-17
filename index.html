@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Хімчистка авто Львів - CarLux | Професійна хімчистка салону за 1 день.</title>
+<meta name="description" content="Хімчистка авто у Львові від CarLux. Професійна хімчистка салону за 1 день. Видалення плям і запахів, повна сушка салону. Гарантія якості. Ціни та запис онлайн.">
+<meta name="robots" content="noindex,nofollow">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0F1420;--navy2:#161C2C;--line:#E6E9F0;--blue:#4E7CFA;--blue2:#7C9CFF;--warm:#F2A65A;--paper:#F6F8FC;--ink:#0F1420;--mute:#5E6679;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.wrap{width:min(1240px,92vw);margin:0 auto}
+h1,h2,h3,h4{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em;line-height:1.08}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 24px;border-radius:10px;font-weight:600;font-size:15px;border:0;cursor:pointer;transition:.2s}
+.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{background:#3b68ea}
+.btn-navy{background:var(--navy);color:#fff}.btn-navy:hover{background:#1f2840}
+.btn-line{border:1px solid var(--line);background:#fff}.btn-line:hover{border-color:var(--ink)}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--blue)}
+.kick:before{content:"";width:18px;height:2px;background:var(--blue)}
+
+/* top line + header */
+.top{background:var(--navy);color:rgba(255,255,255,.7);font-size:13px}
+.top .wrap{display:flex;justify-content:space-between;height:40px;align-items:center}
+.top b{color:var(--warm);font-weight:600}
+.hdr{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:40px;height:78px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Manrope;font-weight:700;letter-spacing:.1em}
+.logo img{height:46px}.logo small{display:block;font-size:9px;letter-spacing:.4em;color:var(--blue);font-weight:500}
+.nav{display:flex;gap:28px;font-size:14px;font-weight:500;color:#2b3245;flex:1}
+.nav a:hover{color:var(--blue)}
+.mega{position:relative}
+.mega>.pnl{position:absolute;top:44px;left:-40px;width:640px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 40px 80px -30px rgba(15,20,32,.3);padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:6px;opacity:0;pointer-events:none;transform:translateY(8px);transition:.2s}
+.mega:hover>.pnl{opacity:1;pointer-events:auto;transform:none}
+.pnl a{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;padding:10px;border-radius:12px}
+.pnl a:hover{background:var(--paper)}
+.pnl img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.pnl b{display:block;font-size:15px;color:var(--ink)}.pnl small{color:var(--mute);font-size:12px}
+.hdr-tel{text-align:right;font-weight:700;font-size:16px}.hdr-tel small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
+
+/* hero */
+.hero{padding:60px 0 90px;background:linear-gradient(180deg,#fff,var(--paper))}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(40px,5.2vw,72px);font-weight:700;margin:18px 0 22px}
+.hero h1 span{color:var(--blue)}
+.hero p.lead{font-size:18px;color:var(--mute);max-width:540px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px 0 36px;max-width:540px}
+.checks li{list-style:none;display:flex;gap:10px;font-size:15px;font-weight:500}
+.checks li:before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:rgba(78,124,250,.12);color:var(--blue);display:grid;place-items:center;font-size:12px;font-weight:700}
+.hero .cta{display:flex;gap:12px}
+.hv{position:relative;height:600px}
+.hv .m{position:absolute;inset:0 0 0 60px;border-radius:24px;overflow:hidden}
+.hv .m img{width:100%;height:100%;object-fit:cover}
+.hv .s{position:absolute;left:0;bottom:50px;width:230px;height:290px;border-radius:18px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px -20px rgba(15,20,32,.35)}
+.hv .s img{width:100%;height:100%;object-fit:cover}
+.chip{position:absolute;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 20px 50px -20px rgba(15,20,32,.35);display:flex;gap:12px;align-items:center;font-size:13px}
+.chip b{font-family:Manrope;font-size:22px;display:block;line-height:1}
+.chip i{font-style:normal;width:40px;height:40px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center}
+.chip.c1{top:40px;right:-20px}.chip.c2{bottom:-24px;right:60px}
+
+/* quick calc */
+.calc{margin-top:-46px;position:relative;z-index:5}
+.calc .box{background:var(--navy);color:#fff;border-radius:20px;padding:26px 30px;display:grid;grid-template-columns:1.3fr 1fr auto auto;gap:18px;align-items:end;box-shadow:0 40px 80px -40px rgba(15,20,32,.6)}
+.calc label{font-size:12px;color:rgba(255,255,255,.55);display:block}
+.calc select{width:100%;margin-top:6px;padding:14px;border-radius:10px;border:1px solid #2A3348;background:#1B2235;color:#fff;font:500 15px Inter}
+.calc .res{padding:0 10px}.calc .res b{font-family:Manrope;font-size:32px;display:block;line-height:1.1}
+.calc .res small{color:var(--warm);font-size:12px}
+
+section{padding:110px 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:50px}
+.sh h2{font-size:clamp(32px,3.8vw,50px);margin-top:12px}
+.sh p{color:var(--mute);font-size:16px}
+
+/* services list */
+.sl{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.si{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;transition:.3s;display:flex;flex-direction:column}
+.si:hover{transform:translateY(-6px);box-shadow:0 40px 70px -40px rgba(15,20,32,.4);border-color:transparent}
+.si .im{height:220px;overflow:hidden}.si .im img{width:100%;height:100%;object-fit:cover;transition:.6s}.si:hover .im img{transform:scale(1.06)}
+.si .tx{padding:22px;flex:1;display:flex;flex-direction:column}
+.si h3{font-size:21px;margin-bottom:8px}.si p{color:var(--mute);font-size:14px;flex:1}
+.si .ft{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:14px}
+.si .ft b{font-size:16px}.si .ft span{color:var(--blue);font-weight:600}
+
+/* numbers */
+.nums{background:var(--navy);color:#fff;padding:70px 0}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.nums div div{padding:0 30px;border-left:1px solid #2A3348}
+.nums b{font-family:Manrope;font-size:52px;display:block}
+.nums span{color:rgba(255,255,255,.6);font-size:14px}
+
+/* compare table */
+.cmp{border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.cmp table{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{padding:16px 24px;text-align:left;border-bottom:1px solid var(--line)}
+.cmp th{background:var(--paper);font-weight:600;font-size:13px;color:var(--mute)}
+.cmp th:nth-child(n+2),.cmp td:nth-child(n+2){text-align:center;width:180px}
+.cmp td.y{color:var(--blue);font-weight:700}.cmp td.n{color:#B6BCCB}
+.cmp tr.pr td{font-family:Manrope;font-size:20px;font-weight:700;background:var(--paper)}
+.cmp .hl{background:rgba(78,124,250,.06)}
+
+/* about split */
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.ab .ph{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ab .ph img{border-radius:16px;height:300px;width:100%;object-fit:cover}.ab .ph img:first-child{grid-row:span 2;height:614px}
+.ab ul{margin:26px 0 32px}.ab li{list-style:none;padding:16px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;font-weight:500}.ab li span{color:var(--mute);font-weight:400}
+
+/* reviews */
+.rw{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.rc{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
+.rc .st{color:var(--warm);letter-spacing:2px;font-size:14px}.rc p{font-size:14px;margin:12px 0 18px;color:#2b3245}
+.rc b{font-size:14px}.rc small{display:block;color:var(--mute);font-size:12px}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between}
+summary:after{content:"+";color:var(--blue);font-size:22px}details[open] summary:after{content:"−"}
+details p{color:var(--mute);margin-top:12px}
+
+/* contacts */
+.ct{display:grid;grid-template-columns:1fr 1fr;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.ct .l{padding:50px;background:#fff}.ct .l h2{font-size:40px;margin:12px 0 24px}
+.ct .addr{display:grid;gap:14px;margin-bottom:28px}.ct .addr div{padding:18px;border-radius:12px;background:var(--paper)}
+.ct .addr b{display:block}.ct .addr small{color:var(--mute)}
+.ct .map{background:#E9EDF5 url('img/p_2.jpg') center/cover;min-height:460px;position:relative}
+.ct .map:after{content:"Google Maps — дві точки CarLux";position:absolute;left:20px;bottom:20px;background:#fff;padding:10px 14px;border-radius:10px;font-size:13px;font-weight:600}
+
+footer{background:var(--navy);color:rgba(255,255,255,.6);padding:70px 0 30px;font-size:14px}
+.fg{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
+footer h5{color:#fff;font-size:14px;margin-bottom:16px}footer li{list-style:none;margin:8px 0}footer a:hover{color:#fff}
+.cp{margin-top:50px;padding-top:22px;border-top:1px solid #2A3348;display:flex;justify-content:space-between}
+.logo.w{color:#fff}
+.float{position:fixed;right:24px;bottom:24px;z-index:60;display:flex;flex-direction:column;gap:10px}
+.float a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:0 14px 30px -10px rgba(15,20,32,.5)}
+@media(max-width:900px){.nav,.hdr-tel{display:none}.top .wrap>span:first-child{display:none}.top .wrap{justify-content:center}.hero .wrap,.sh,.ab,.faq,.ct{grid-template-columns:1fr}.hv{height:420px}.sl,.rw,.fg{grid-template-columns:1fr 1fr}.nums .wrap{grid-template-columns:1fr 1fr;gap:30px}.calc .box{grid-template-columns:1fr}}
+
+/* ===== вікно запису: стиль B — біла бічна панель ===== */
+.bk{position:fixed;inset:0;z-index:100;pointer-events:none}
+.bk.open{pointer-events:auto}
+.bk-backdrop{position:absolute;inset:0;background:rgba(15,20,32,.45);opacity:0;transition:.3s}
+.bk.open .bk-backdrop{opacity:1}
+.bk-panel{position:absolute;top:0;right:0;bottom:0;width:min(520px,100vw);background:#fff;overflow:auto;transform:translateX(100%);transition:.4s cubic-bezier(.2,.8,.2,1);box-shadow:-30px 0 80px -20px rgba(15,20,32,.35);display:flex;flex-direction:column}
+.bk.open .bk-panel{transform:none}
+.bk-x{position:absolute;right:20px;top:22px;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:22px;cursor:pointer}
+.bk-head{padding:30px 34px 22px;background:var(--navy);color:#fff}
+.bk-head .bk-x{border-color:#2A3348;background:none;color:#fff}
+.bk-kicker{font-size:12px;color:var(--warm);font-weight:600}
+.bk-title{font-family:Manrope;font-size:28px;font-weight:700;margin:4px 0 18px}
+.bk-steps{display:flex;gap:6px}.bk-steps i{flex:1;height:4px;border-radius:4px;background:#2A3348}.bk-steps i.on{background:var(--blue)}
+.bk-body{padding:28px 34px;flex:1}
+.bk-label{font-weight:600;font-size:15px;margin:4px 0 14px}
+.bk-grid{display:grid;gap:10px}
+.bk-opt{display:grid;grid-template-columns:1fr auto;gap:2px 14px;text-align:left;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;font-family:Inter;transition:.15s}
+.bk-opt:hover{border-color:var(--blue)}.bk-opt.sel{border-color:var(--blue);box-shadow:0 0 0 3px rgba(78,124,250,.15)}
+.bk-opt b{font-size:15px}.bk-opt span{font-size:13px;color:var(--mute)}.bk-opt em{grid-row:1/3;grid-column:2;align-self:center;font-style:normal;font-weight:700;color:var(--blue)}
+.bk-cls,.bk-days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:22px}.bk-days{grid-template-columns:repeat(3,1fr)}
+.bk-c,.bk-d{padding:14px 6px;border:1px solid var(--line);border-radius:10px;background:#fff;font:600 14px Inter;cursor:pointer}
+.bk-d small{display:block;font-size:11px;color:var(--mute);font-weight:500}
+.bk-c.sel,.bk-d.sel{background:var(--navy);color:#fff;border-color:var(--navy)}.bk-d.sel small{color:rgba(255,255,255,.6)}
+.bk-price{display:grid;grid-template-columns:1fr auto;align-items:center;background:var(--paper);border-radius:12px;padding:18px;margin-bottom:22px}
+.bk-price span{color:var(--mute);font-size:13px}.bk-price strong{font-family:Manrope;font-size:28px;color:var(--blue)}.bk-price small{grid-column:1/3;font-size:12px;color:#B26B22;margin-top:4px}
+.bk-nav{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.bk-back{background:none;border:0;color:var(--mute);font:500 14px Inter;cursor:pointer}
+.bk-next{padding:15px 28px;border:0;border-radius:10px;background:var(--blue);color:#fff;font:600 15px Inter;cursor:pointer}.bk-next:disabled{opacity:.35}
+.bk-summary{border:1px solid var(--line);border-radius:12px;margin-bottom:22px}
+.bk-summary div{display:flex;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line);font-size:14px}.bk-summary div:last-child{border:0;background:var(--paper)}.bk-summary span{color:var(--mute)}
+.bk-f{display:block;margin-bottom:14px;font-size:13px;font-weight:600}
+.bk-f input{width:100%;margin-top:6px;padding:15px 16px;border:1px solid var(--line);border-radius:10px;font:16px Inter;outline:none}.bk-f input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(78,124,250,.15)}
+.bk-fine{font-size:12px;color:var(--mute);margin-top:16px}.bk-fine a{color:var(--blue);font-weight:600}
+.bk-done{text-align:center;padding-top:40px}.bk-ok{width:76px;height:76px;margin:0 auto 18px;border-radius:50%;background:rgba(78,124,250,.12);color:var(--blue);display:grid;place-items:center;font-size:34px}.bk-done .bk-title{color:var(--ink)}.bk-done p{color:var(--mute);margin-bottom:24px}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Детейлінг-студія у Львові · 2 локації</span><span><b>−10%</b> при записі онлайн · мийка + озонація у подарунок</span></div></div>
+<header class="hdr"><div class="wrap">
+  <a href="#" class="logo"><img src="img/logo-3.png" alt="CarLux Detailing"><span>CARLUX<small>DETAILING</small></span></a>
+  <nav class="nav">
+    <span class="mega"><a href="#">Послуги ▾</a><div class="pnl">
+      <a href="#"><img src="img/p_13.jpg" alt=""><div><b>Хімчистка салону</b><small>від 4 500 грн · 1 день</small></div></a>
+      <a href="#"><img src="img/p_6.jpg" alt=""><div><b>Полірування кузова</b><small>від 6 900 грн · RUPES</small></div></a>
+      <a href="#"><img src="img/p_4.jpg" alt=""><div><b>Керамічне покриття</b><small>від $150 · гарантія</small></div></a>
+      <a href="#"><img src="img/p_2.jpg" alt=""><div><b>Комплекс «Як з салону»</b><small>від 9 900 грн</small></div></a>
+    </div></span>
+    <a href="#">Ціни</a><a href="#">Наші роботи</a><a href="#">Про компанію</a><a href="#">Для бізнесу</a><a href="#">Контакти</a>
+  </nav>
+  <a class="hdr-tel" href="tel:+380972189000">+38 097 218 9000<small>дзвоніть або пишіть</small></a>
+  <a href="#" class="btn btn-blue" data-book>Онлайн-запис</a>
+</div></header>
+
+<section class="hero" style="padding-top:60px">
+  <div class="wrap">
+    <div>
+      <span class="kick">Детейлінг-студія CarLux · Львів</span>
+      <h1>Хімчистка салону авто у Львові <span>за 1 день</span></h1>
+      <p class="lead">Професійна хімчистка, полірування та керамічне покриття. Фіксована ціна за класом авто, гарантія 20 днів і понад 10 000 задоволених клієнтів.</p>
+      <ul class="checks"><li>Демонтаж сидінь</li><li>Видалення плям і запахів</li><li>Гіпоалергенна хімія</li><li>Мийка + озонація в подарунок</li></ul>
+      <div class="cta"><a href="#" class="btn btn-blue" data-book="himchystka">Записатися зі знижкою 10%</a><a href="#prices" class="btn btn-line">Дивитись ціни</a></div>
+    </div>
+    <div class="hv">
+      <div class="m"><img src="img/p_10.jpg" alt="Mercedes у студії CarLux"></div>
+      <div class="s"><img src="img/p_13.jpg" alt="Хімчистка салону Porsche"></div>
+      <div class="chip c1"><i>★</i><div><b>10 000+</b>клієнтів</div></div>
+      <div class="chip c2"><i>⏱</i><div><b>6–10 год</b>і авто готове</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap calc"><div class="box">
+  <div><label>Послуга</label><select id="cs"><option value="himchystka">Хімчистка салону DELUX</option><option value="himchystka_p">Хімчистка DELUX PREMIUM</option><option value="poliruvannya">Полірування кузова</option><option value="keramika">Керамічне покриття</option><option value="kompleks">Комплекс хімчистка + полірування</option></select></div>
+  <div><label>Клас авто</label><select id="cc"><option value="0">Mini</option><option value="1" selected>Sedan</option><option value="2">Crossover</option><option value="3">Jeep</option></select></div>
+  <div class="res"><label>Вартість</label><b id="cr">4 900 грн</b><small>з урахуванням −10%</small></div>
+  <a href="#" class="btn btn-blue" id="cb" data-book="himchystka">Записатися</a>
+</div></div>
+
+<section>
+  <div class="wrap">
+    <div class="sh"><div><span class="kick">Послуги</span><h2>Повний цикл догляду за авто в одній студії</h2></div><p>Кожна послуга — окрема сторінка з детальним описом, етапами, цінами, фото робіт і FAQ. Так Google краще ранжує кожен напрямок окремо.</p></div>
+    <div class="sl">
+      <a href="#" class="si"><div class="im"><img src="img/p_13.jpg" alt=""></div><div class="tx"><h3>Хімчистка салону</h3><p>Глибоке очищення сидінь, стелі, килимів і пластику з повною сушкою.</p><div class="ft"><b>від 4 500 грн</b><span>Детальніше →</span></div></div></a>
+      <a href="#" class="si"><div class="im"><img src="img/p_6.jpg" alt=""></div><div class="tx"><h3>Полірування кузова</h3><p>Відновлення ЛКП, прибирання подряпин і «павутинки» системою RUPES.</p><div class="ft"><b>від 6 900 грн</b><span>Детальніше →</span></div></div></a>
+      <a href="#" class="si"><div class="im"><img src="img/p_4.jpg" alt=""></div><div class="tx"><h3>Керамічне покриття</h3><p>Захист лаку від хімії й дрібних подряпин, глибокий блиск надовго.</p><div class="ft"><b>від $150</b><span>Детальніше →</span></div></div></a>
+      <a href="#" class="si"><div class="im"><img src="img/p_2.jpg" alt=""></div><div class="tx"><h3>Комплекс</h3><p>Хімчистка + полірування DELUX PREMIUM — авто як із салону.</p><div class="ft"><b>від 9 900 грн</b><span>Детальніше →</span></div></div></a>
+    </div>
+  </div>
+</section>
+
+<div class="nums"><div class="wrap">
+  <div><div><b>10 000+</b><span>клієнтів обслужено</span></div></div>
+  <div><div><b>1 день</b><span>середній термін виконання</span></div></div>
+  <div><div><b>20 днів</b><span>гарантія на роботи</span></div></div>
+  <div><div><b>2</b><span>студії у Львові</span></div></div>
+</div></div>
+
+<section id="prices" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="sh"><div><span class="kick">Пакети</span><h2>DELUX чи DELUX PREMIUM?</h2></div><p>Обидва пакети включають повну хімчистку. PREMIUM додає догляд за кузовом і двигуном.</p></div>
+    <div class="cmp"><table>
+      <tr><th>Що входить</th><th>DELUX</th><th class="hl">DELUX PREMIUM</th></tr>
+      <tr><td>Демонтаж сидінь, чистка стелі, сидінь, ковроліну</td><td class="y">✓</td><td class="y hl">✓</td></tr>
+      <tr><td>Чистка вентиляції парою + Fresh Air</td><td class="y">✓</td><td class="y hl">✓</td></tr>
+      <tr><td>Повна мийка авто</td><td class="y">✓</td><td class="y hl">✓</td></tr>
+      <tr><td>Озонація салону</td><td class="n">—</td><td class="y hl">✓</td></tr>
+      <tr><td>Антидощ GLACO, видалення бітуму</td><td class="n">—</td><td class="y hl">✓</td></tr>
+      <tr><td>Керамічний віск GYEON, миття двигуна</td><td class="n">—</td><td class="y hl">✓</td></tr>
+      <tr class="pr"><td>Sedan</td><td>4 900 грн</td><td class="hl">7 000 грн</td></tr>
+      <tr><td></td><td><a href="#" class="btn btn-line" data-book="himchystka">Обрати</a></td><td class="hl"><a href="#" class="btn btn-blue" data-book="himchystka_p">Обрати</a></td></tr>
+    </table></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap ab">
+    <div class="ph"><img src="img/p_4.jpg" alt=""><img src="img/p_10.jpg" alt=""><img src="img/p_2.jpg" alt=""></div>
+    <div>
+      <span class="kick">Про компанію</span>
+      <h2 style="font-size:46px;margin:12px 0 18px">CarLux — детейлінг з корпоративним стандартом якості</h2>
+      <p style="color:var(--mute)">Багаторічний досвід у поліруванні кузова та хімчистці салону. Роботи оцінює досвідчений менеджер, якість контролюється на кожному етапі, а хімія — тільки професійна й гіпоалергенна.</p>
+      <ul><li>Обладнання<span>Karcher, Rupes</span></li><li>Хімія<span>Kenotek, Nanolex, CarPro, GYEON</span></li><li>Корпоративні клієнти<span>Mercedes-Benz, METRO, Київстар</span></li><li>Оплата<span>готівка · картка · безготівково</span></li></ul>
+      <a href="#" class="btn btn-navy">Більше про CarLux →</a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sh"><div><span class="kick">Відгуки</span><h2>Що кажуть клієнти</h2></div><p>Відгуки редагуються в адмінці так само, як зараз.</p></div>
+    <div class="rw">
+      <div class="rc"><div class="st">★★★★★</div><p>Виконали повну хімчистку салону. Opel Astra. Якість дуже висока. Всі плями відійшли. Салон як новий.</p><b>Taras Shanayda</b><small>Opel Astra</small></div>
+      <div class="rc"><div class="st">★★★★★</div><p>Робила хімчистку салону свого Міні Купера. Почистили якісно. Приємний персонал. Рекомендую!</p><b>Maryna Klochanyk</b><small>Mini Cooper</small></div>
+      <div class="rc"><div class="st">★★★★★</div><p>Авто було дуже занедбане. Забрав на другий день просто в ідеальному стані. Ніби з автосалону!</p><b>Ruslan Oganian</b><small>Mitsubishi Lancer X</small></div>
+      <div class="rc"><div class="st">★★★★★</div><p>Відновили салон краще ніж був із салону. Вдячний хлопцям за якісну роботу.</p><b>Oleg Kr-k</b><small>SsangYong Kyron</small></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--paper)">
+  <div class="wrap faq">
+    <div><span class="kick">FAQ</span><h2 style="font-size:44px;margin:12px 0 18px">Часті питання</h2><p style="color:var(--mute)">FAQ-блоки з розміткою FAQPage дають розширені сніпети в Google.</p></div>
+    <div>
+      <details open><summary>Скільки триває хімчистка салону?</summary><p>Від 6 до 10 годин залежно від стану салону. Зранку здаєте — ввечері забираєте.</p></details>
+      <details><summary>Чи висохне салон до видачі?</summary><p>Так, повна сушка салону входить у кожен пакет.</p></details>
+      <details><summary>Чи безпечна хімія для дітей?</summary><p>Використовуємо сертифіковану гіпоалергенну хімію провідних виробників.</p></details>
+      <details><summary>Чи є гарантія?</summary><p>Так, гарантія 100% на послуги протягом 20 днів.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap ct">
+    <div class="l"><span class="kick">Контакти</span><h2>Приїжджайте в зручну студію</h2>
+      <div class="addr"><div><b>вул. Богдана Кріля «Пірата», 13</b><small>Львів · Маршрут →</small></div><div><b>вул. Чорновола, 45а</b><small>Львів · Маршрут →</small></div></div>
+      <div style="display:flex;gap:10px"><a href="tel:+380972189000" class="btn btn-navy">+38 097 218 9000</a><a href="#" class="btn btn-blue" data-book>Записатися</a></div>
+    </div>
+    <div class="map"></div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <div class="fg">
+    <div><a href="#" class="logo w"><img src="img/logo-3.png" alt=""><span>CARLUX<small>DETAILING</small></span></a><p style="margin-top:16px;max-width:320px">Хімчистка салону, полірування та кераміка у Львові.</p></div>
+    <div><h5>Послуги</h5><ul><li><a href="#">Хімчистка салону</a></li><li><a href="#">Полірування</a></li><li><a href="#">Кераміка</a></li><li><a href="#">Комплекс</a></li></ul></div>
+    <div><h5>Компанія</h5><ul><li><a href="#">Про нас</a></li><li><a href="#">Роботи</a></li><li><a href="#">Для бізнесу</a></li><li><a href="#">Контакти</a></li></ul></div>
+    <div><h5>Зв’язок</h5><ul><li><a href="tel:+380972189000">+38 097 218 9000</a></li><li><a href="#">Instagram</a></li><li><a href="#">Telegram</a></li><li><a href="#">Viber</a></li></ul></div>
+  </div>
+  <div class="cp"><span>© CarLux Detailing</span><span>carlux.com.ua</span></div>
+</div></footer>
+<div class="float"><a href="#" style="background:#229ED9">✈</a><a href="tel:+380972189000" style="background:var(--blue)">✆</a></div>
+
+<script src="assets/booking.js"></script>
+<script>
+const {PRICES,fmt}=CarLuxBook,cs=document.getElementById('cs'),cc=document.getElementById('cc');
+function u(){const v=PRICES[cs.value];document.getElementById('cr').textContent=fmt(v.p[cc.value],v.unit);document.getElementById('cb').dataset.book=cs.value}
+cs.onchange=cc.onchange=u;u();
+</script>
+</body>
+</html>
